@@ -1,3 +1,6 @@
+nombre:Isrrael Grimaldes Mendoza
+codigo: 202412616
+grupo: 1
 # maven
 Apache maven es una herramienta de automatizacion y gestión de proyectos usada principalmente en proyectos Java.
 se encarga de compilar, probar, empaquetar y gestionar dependencias del proyecto automaticamente.
